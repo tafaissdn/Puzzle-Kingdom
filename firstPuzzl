@@ -1,0 +1,60 @@
+
+{
+  "ads": {
+    "provider": "admob",
+    "master_enabled": false,
+    "test_mode": true,
+
+    "banner": {
+      "enabled": true,
+      "unit_id": "YOUR_BANNER_AD_UNIT_ID",
+      "placement": "home_bottom",
+      "refresh_interval_seconds": 60
+    },
+
+    "interstitial": {
+      "enabled": true,
+      "unit_id": "YOUR_INTERSTITIAL_AD_UNIT_ID",
+      "show_after_actions": [
+        "image_to_pdf",
+        "merge_pdf",
+        "compress_pdf",
+        "pdf_to_image"
+      ],
+      "min_interval_seconds": 180,
+      "max_per_day": 8,
+      "show_on_app_open": false
+    },
+
+    "native": {
+      "enabled": true,
+      "unit_id": "YOUR_NATIVE_AD_UNIT_ID",
+      "placements": [
+        "home_recent_files",
+        "files_list"
+      ],
+      "items_between_ads": 6
+    },
+
+    "rewarded": {
+      "enabled": true,
+      "unit_id": "YOUR_REWARDED_AD_UNIT_ID",
+      "rewards": {
+        "remove_watermark": true,
+        "extra_compression": true,
+        "premium_export": true
+      }
+    }
+  },
+
+  "privacy": {
+    "gdpr_consent_required": true,
+    "use_ump_sdk": true,
+    "request_non_personalized_ads_when_required": true
+  },
+
+  "fallback": {
+    "hide_ads_on_load_failure": true,
+    "retry_delay_seconds": 60
+  }
+}
